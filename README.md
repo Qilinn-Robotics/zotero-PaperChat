@@ -1,5 +1,7 @@
 # zotero-PaperChat
 
+[![Zotero Plugins grade](https://zoteroplugins.org/badge/zotero-paperchat.svg)](https://zoteroplugins.org/p/zotero-paperchat)
+
 PaperChat is a clean AI sidebar plugin for Zotero (only tested in Zotero 8).
 
 ## Features

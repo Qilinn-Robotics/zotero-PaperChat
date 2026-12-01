@@ -1,10 +1,10 @@
 {
   "name": "zotero-paperchat",
   "type": "module",
-  "version": "0.2.4",
+  "version": "0.2.6",
   "author": "qilinli",
   "description": "PaperChat: a clean AI sidebar for Zotero.",
-  "homepage": "https://github.com/qilinli/zotero-PaperChat",
+  "homepage": "https://github.com/Qilinn-Robotics/zotero-PaperChat",
   "config": {
     "addonName": "PaperChat",
     "addonID": "paperchat@qilinli.local",
@@ -14,10 +14,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qilinli/zotero-PaperChat.git"
+    "url": "git+https://github.com/Qilinn-Robotics/zotero-PaperChat.git"
   },
   "bugs": {
-    "url": "https://github.com/qilinli/zotero-PaperChat/issues"
+    "url": "https://github.com/Qilinn-Robotics/zotero-PaperChat/issues"
   },
   "license": "AGPL-3.0-or-later",
   "scripts": {
@@ -30,7 +30,7 @@
   "dependencies": {
     "katex": "^0.16.28",
     "markdown-it": "^14.1.1",
-    "zotero-plugin-toolkit": "^5.0.0-0"
+    "zotero-plugin-toolkit": "^6.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.24.0",
